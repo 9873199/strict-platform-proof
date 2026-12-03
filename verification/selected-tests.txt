@@ -1,0 +1,80 @@
+{"Time":"2026-12-03T13:09:07.7710256+08:00","Action":"start","Package":"github.com/google/go-attestation/attest"}
+{"Time":"2026-12-03T13:09:07.8122364+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestParseEventLogWindows"}
+{"Time":"2026-12-03T13:09:07.8122364+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestParseEventLogWindows","Output":"=== RUN   TestParseEventLogWindows\n"}
+{"Time":"2026-12-03T13:09:07.8138628+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestParseEventLogWindows","Output":"--- PASS: TestParseEventLogWindows (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8144078+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestParseEventLogWindows","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8144078+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestParseCryptoAgileEventLog"}
+{"Time":"2026-12-03T13:09:07.8144078+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestParseCryptoAgileEventLog","Output":"=== RUN   TestParseCryptoAgileEventLog\n"}
+{"Time":"2026-12-03T13:09:07.8144078+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestParseCryptoAgileEventLog","Output":"--- PASS: TestParseCryptoAgileEventLog (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8144078+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestParseCryptoAgileEventLog","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8144078+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestEventLog"}
+{"Time":"2026-12-03T13:09:07.8144078+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestEventLog","Output":"=== RUN   TestEventLog\n"}
+{"Time":"2026-12-03T13:09:07.8161122+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestEventLog","Output":"--- PASS: TestEventLog (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8161122+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestEventLog","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8161122+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestParseShortNoAction"}
+{"Time":"2026-12-03T13:09:07.8161122+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestParseShortNoAction","Output":"=== RUN   TestParseShortNoAction\n"}
+{"Time":"2026-12-03T13:09:07.8166601+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestParseShortNoAction","Output":"--- PASS: TestParseShortNoAction (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8166601+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestParseShortNoAction","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8166601+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyAll"}
+{"Time":"2026-12-03T13:09:07.8166601+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyAll","Output":"=== RUN   TestVerifyAll\n"}
+{"Time":"2026-12-03T13:09:07.8166601+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyAll","Output":"--- PASS: TestVerifyAll (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8166601+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyAll","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8172208+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictSuccess"}
+{"Time":"2026-12-03T13:09:07.8172208+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictSuccess","Output":"=== RUN   TestVerifyPlatformStrictSuccess\n"}
+{"Time":"2026-12-03T13:09:07.8189366+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictSuccess","Output":"--- PASS: TestVerifyPlatformStrictSuccess (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8195435+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictSuccess","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8195435+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsReusedVerificationState"}
+{"Time":"2026-12-03T13:09:07.8195435+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsReusedVerificationState","Output":"=== RUN   TestVerifyPlatformStrictRejectsReusedVerificationState\n"}
+{"Time":"2026-12-03T13:09:07.8207201+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsReusedVerificationState","Output":"--- PASS: TestVerifyPlatformStrictRejectsReusedVerificationState (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.821362+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsReusedVerificationState","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.821362+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsBrokenQuote"}
+{"Time":"2026-12-03T13:09:07.821362+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsBrokenQuote","Output":"=== RUN   TestVerifyPlatformStrictRejectsBrokenQuote\n"}
+{"Time":"2026-12-03T13:09:07.8225251+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsBrokenQuote","Output":"--- PASS: TestVerifyPlatformStrictRejectsBrokenQuote (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8225251+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsBrokenQuote","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8225251+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictSameIndexTwoBanks"}
+{"Time":"2026-12-03T13:09:07.8225251+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictSameIndexTwoBanks","Output":"=== RUN   TestVerifyPlatformStrictSameIndexTwoBanks\n"}
+{"Time":"2026-12-03T13:09:07.8236086+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictSameIndexTwoBanks","Output":"--- PASS: TestVerifyPlatformStrictSameIndexTwoBanks (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8236086+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictSameIndexTwoBanks","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8236086+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictWrongChallenge"}
+{"Time":"2026-12-03T13:09:07.8236086+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictWrongChallenge","Output":"=== RUN   TestVerifyPlatformStrictWrongChallenge\n"}
+{"Time":"2026-12-03T13:09:07.8241668+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictWrongChallenge","Output":"--- PASS: TestVerifyPlatformStrictWrongChallenge (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8247127+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictWrongChallenge","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8247127+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictLogCoverage"}
+{"Time":"2026-12-03T13:09:07.8247127+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictLogCoverage","Output":"=== RUN   TestVerifyPlatformStrictLogCoverage\n"}
+{"Time":"2026-12-03T13:09:07.8252835+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictLogCoverage","Output":"--- PASS: TestVerifyPlatformStrictLogCoverage (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8258784+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictLogCoverage","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8258784+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictDoesNotCrossFillBanks"}
+{"Time":"2026-12-03T13:09:07.8258784+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictDoesNotCrossFillBanks","Output":"=== RUN   TestVerifyPlatformStrictDoesNotCrossFillBanks\n"}
+{"Time":"2026-12-03T13:09:07.8264595+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictDoesNotCrossFillBanks","Output":"--- PASS: TestVerifyPlatformStrictDoesNotCrossFillBanks (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8270984+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictDoesNotCrossFillBanks","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8270984+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictWorkarounds"}
+{"Time":"2026-12-03T13:09:07.8270984+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictWorkarounds","Output":"=== RUN   TestVerifyPlatformStrictWorkarounds\n"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictWorkarounds","Output":"--- PASS: TestVerifyPlatformStrictWorkarounds (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictWorkarounds","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs","Output":"=== RUN   TestVerifyPlatformStrictRejectsMalformedInputs\n"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_challenge"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_challenge","Output":"=== RUN   TestVerifyPlatformStrictRejectsMalformedInputs/empty_challenge\n"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_challenge","Output":"--- PASS: TestVerifyPlatformStrictRejectsMalformedInputs/empty_challenge (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_challenge","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_quotes"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_quotes","Output":"=== RUN   TestVerifyPlatformStrictRejectsMalformedInputs/empty_quotes\n"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_quotes","Output":"--- PASS: TestVerifyPlatformStrictRejectsMalformedInputs/empty_quotes (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_quotes","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_pcrs"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_pcrs","Output":"=== RUN   TestVerifyPlatformStrictRejectsMalformedInputs/empty_pcrs\n"}
+{"Time":"2026-12-03T13:09:07.8276533+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_pcrs","Output":"--- PASS: TestVerifyPlatformStrictRejectsMalformedInputs/empty_pcrs (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8282028+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_pcrs","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8282028+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_event_log"}
+{"Time":"2026-12-03T13:09:07.8282028+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_event_log","Output":"=== RUN   TestVerifyPlatformStrictRejectsMalformedInputs/empty_event_log\n"}
+{"Time":"2026-12-03T13:09:07.8282028+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_event_log","Output":"--- PASS: TestVerifyPlatformStrictRejectsMalformedInputs/empty_event_log (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8282028+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs/empty_event_log","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8282028+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs","Output":"--- PASS: TestVerifyPlatformStrictRejectsMalformedInputs (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8282028+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictRejectsMalformedInputs","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8282028+08:00","Action":"run","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictInputsUnchangedOnSuccess"}
+{"Time":"2026-12-03T13:09:07.8282028+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictInputsUnchangedOnSuccess","Output":"=== RUN   TestVerifyPlatformStrictInputsUnchangedOnSuccess\n"}
+{"Time":"2026-12-03T13:09:07.8287477+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictInputsUnchangedOnSuccess","Output":"--- PASS: TestVerifyPlatformStrictInputsUnchangedOnSuccess (0.00s)\n"}
+{"Time":"2026-12-03T13:09:07.8287477+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Test":"TestVerifyPlatformStrictInputsUnchangedOnSuccess","Elapsed":0}
+{"Time":"2026-12-03T13:09:07.8298321+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Output":"PASS\n"}
+{"Time":"2026-12-03T13:09:07.8434599+08:00","Action":"output","Package":"github.com/google/go-attestation/attest","Output":"ok  \tgithub.com/google/go-attestation/attest\t0.072s\n"}
+{"Time":"2026-12-03T13:09:07.8434599+08:00","Action":"pass","Package":"github.com/google/go-attestation/attest","Elapsed":0.073}

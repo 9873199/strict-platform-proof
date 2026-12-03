@@ -1,0 +1,17 @@
+{
+  "uid": 12879,
+  "exit_code": 1,
+  "independent_subtests": {
+    "pass": 18,
+    "fail": 4,
+    "skip": 0
+  },
+  "source_unchanged": true,
+  "network": "none; software RSA signatures and independently encoded TPM quote/event log",
+  "failed_subtests": [
+    "TestIndependent/SHA1_bank_SHA256_AK_valid",
+    "TestIndependent/SHA256_bank_SHA384_AK_valid",
+    "TestIndependent/Reject_bank_hash_composite_under_SHA256_AK",
+    "TestIndependent/same_index_two_banks_valid"
+  ]
+}

@@ -1,0 +1,100 @@
+{"Time":"2026-12-03T13:38:50.5037934+08:00","Action":"start","Package":"github.com/google/go-attestation/independent"}
+{"Time":"2026-12-03T13:38:50.530799+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent"}
+{"Time":"2026-12-03T13:38:50.530799+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent","Output":"=== RUN   TestIndependent\n"}
+{"Time":"2026-12-03T13:38:50.5313304+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA256_bank_SHA256_AK"}
+{"Time":"2026-12-03T13:38:50.5313304+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA256_bank_SHA256_AK","Output":"=== RUN   TestIndependent/SHA256_bank_SHA256_AK\n"}
+{"Time":"2026-12-03T13:38:50.6822802+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA256_bank_SHA256_AK","Output":"--- PASS: TestIndependent/SHA256_bank_SHA256_AK (0.15s)\n"}
+{"Time":"2026-12-03T13:38:50.6822802+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA256_bank_SHA256_AK","Elapsed":0.15}
+{"Time":"2026-12-03T13:38:50.6822802+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA1_bank_SHA256_AK_valid"}
+{"Time":"2026-12-03T13:38:50.6822802+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA1_bank_SHA256_AK_valid","Output":"=== RUN   TestIndependent/SHA1_bank_SHA256_AK_valid\n"}
+{"Time":"2026-12-03T13:38:50.7462084+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA1_bank_SHA256_AK_valid","Output":"    contract_test.go:65: valid independently signed evidence rejected: quote 0: quote PCR digest is 32 bytes, want 20\n"}
+{"Time":"2026-12-03T13:38:50.7468605+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA1_bank_SHA256_AK_valid","Output":"--- FAIL: TestIndependent/SHA1_bank_SHA256_AK_valid (0.06s)\n"}
+{"Time":"2026-12-03T13:38:50.7468605+08:00","Action":"fail","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA1_bank_SHA256_AK_valid","Elapsed":0.06}
+{"Time":"2026-12-03T13:38:50.7468605+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA256_bank_SHA384_AK_valid"}
+{"Time":"2026-12-03T13:38:50.7468605+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA256_bank_SHA384_AK_valid","Output":"=== RUN   TestIndependent/SHA256_bank_SHA384_AK_valid\n"}
+{"Time":"2026-12-03T13:38:50.8237555+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA256_bank_SHA384_AK_valid","Output":"    contract_test.go:66: valid independently signed evidence rejected: quote 0: quote PCR digest is 48 bytes, want 32\n"}
+{"Time":"2026-12-03T13:38:50.8237555+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA256_bank_SHA384_AK_valid","Output":"--- FAIL: TestIndependent/SHA256_bank_SHA384_AK_valid (0.08s)\n"}
+{"Time":"2026-12-03T13:38:50.8237555+08:00","Action":"fail","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/SHA256_bank_SHA384_AK_valid","Elapsed":0.08}
+{"Time":"2026-12-03T13:38:50.8237555+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/Reject_bank_hash_composite_under_SHA256_AK"}
+{"Time":"2026-12-03T13:38:50.8237555+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/Reject_bank_hash_composite_under_SHA256_AK","Output":"=== RUN   TestIndependent/Reject_bank_hash_composite_under_SHA256_AK\n"}
+{"Time":"2026-12-03T13:38:50.9759504+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/Reject_bank_hash_composite_under_SHA256_AK","Output":"    contract_test.go:67: invalid evidence returned success or partial result: result=true err=\u003cnil\u003e\n"}
+{"Time":"2026-12-03T13:38:50.9767446+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/Reject_bank_hash_composite_under_SHA256_AK","Output":"--- FAIL: TestIndependent/Reject_bank_hash_composite_under_SHA256_AK (0.15s)\n"}
+{"Time":"2026-12-03T13:38:50.9767446+08:00","Action":"fail","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/Reject_bank_hash_composite_under_SHA256_AK","Elapsed":0.15}
+{"Time":"2026-12-03T13:38:50.9767446+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_nonce"}
+{"Time":"2026-12-03T13:38:50.9767446+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_nonce","Output":"=== RUN   TestIndependent/empty_nonce\n"}
+{"Time":"2026-12-03T13:38:51.0859568+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_nonce","Output":"--- PASS: TestIndependent/empty_nonce (0.11s)\n"}
+{"Time":"2026-12-03T13:38:51.0864961+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_nonce","Elapsed":0.11}
+{"Time":"2026-12-03T13:38:51.0864961+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_quotes"}
+{"Time":"2026-12-03T13:38:51.0864961+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_quotes","Output":"=== RUN   TestIndependent/empty_quotes\n"}
+{"Time":"2026-12-03T13:38:51.2270135+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_quotes","Output":"--- PASS: TestIndependent/empty_quotes (0.14s)\n"}
+{"Time":"2026-12-03T13:38:51.2270135+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_quotes","Elapsed":0.14}
+{"Time":"2026-12-03T13:38:51.2270135+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_pcrs"}
+{"Time":"2026-12-03T13:38:51.2270135+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_pcrs","Output":"=== RUN   TestIndependent/empty_pcrs\n"}
+{"Time":"2026-12-03T13:38:51.2998021+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_pcrs","Output":"--- PASS: TestIndependent/empty_pcrs (0.07s)\n"}
+{"Time":"2026-12-03T13:38:51.3008031+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_pcrs","Elapsed":0.07}
+{"Time":"2026-12-03T13:38:51.3008031+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_log"}
+{"Time":"2026-12-03T13:38:51.3008031+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_log","Output":"=== RUN   TestIndependent/empty_log\n"}
+{"Time":"2026-12-03T13:38:51.4134361+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_log","Output":"--- PASS: TestIndependent/empty_log (0.11s)\n"}
+{"Time":"2026-12-03T13:38:51.4134361+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/empty_log","Elapsed":0.11}
+{"Time":"2026-12-03T13:38:51.4134361+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_nonce"}
+{"Time":"2026-12-03T13:38:51.4134361+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_nonce","Output":"=== RUN   TestIndependent/bad_nonce\n"}
+{"Time":"2026-12-03T13:38:51.5562832+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_nonce","Output":"--- PASS: TestIndependent/bad_nonce (0.14s)\n"}
+{"Time":"2026-12-03T13:38:51.5572513+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_nonce","Elapsed":0.14}
+{"Time":"2026-12-03T13:38:51.5572513+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_signature"}
+{"Time":"2026-12-03T13:38:51.5572513+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_signature","Output":"=== RUN   TestIndependent/bad_signature\n"}
+{"Time":"2026-12-03T13:38:51.6279784+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_signature","Output":"--- PASS: TestIndependent/bad_signature (0.07s)\n"}
+{"Time":"2026-12-03T13:38:51.6282934+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_signature","Elapsed":0.07}
+{"Time":"2026-12-03T13:38:51.6282934+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_digest_length"}
+{"Time":"2026-12-03T13:38:51.6282934+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_digest_length","Output":"=== RUN   TestIndependent/bad_digest_length\n"}
+{"Time":"2026-12-03T13:38:51.7790335+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_digest_length","Output":"--- PASS: TestIndependent/bad_digest_length (0.15s)\n"}
+{"Time":"2026-12-03T13:38:51.7790335+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/bad_digest_length","Elapsed":0.15}
+{"Time":"2026-12-03T13:38:51.7790335+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/duplicate_identity"}
+{"Time":"2026-12-03T13:38:51.7790335+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/duplicate_identity","Output":"=== RUN   TestIndependent/duplicate_identity\n"}
+{"Time":"2026-12-03T13:38:51.956332+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/duplicate_identity","Output":"--- PASS: TestIndependent/duplicate_identity (0.18s)\n"}
+{"Time":"2026-12-03T13:38:51.956332+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/duplicate_identity","Elapsed":0.18}
+{"Time":"2026-12-03T13:38:51.956332+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/missing_selected"}
+{"Time":"2026-12-03T13:38:51.956332+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/missing_selected","Output":"=== RUN   TestIndependent/missing_selected\n"}
+{"Time":"2026-12-03T13:38:52.1512694+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/missing_selected","Output":"--- PASS: TestIndependent/missing_selected (0.20s)\n"}
+{"Time":"2026-12-03T13:38:52.151922+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/missing_selected","Elapsed":0.2}
+{"Time":"2026-12-03T13:38:52.151922+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/extra_pcr"}
+{"Time":"2026-12-03T13:38:52.151922+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/extra_pcr","Output":"=== RUN   TestIndependent/extra_pcr\n"}
+{"Time":"2026-12-03T13:38:52.2592802+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/extra_pcr","Output":"--- PASS: TestIndependent/extra_pcr (0.11s)\n"}
+{"Time":"2026-12-03T13:38:52.2592802+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/extra_pcr","Elapsed":0.11}
+{"Time":"2026-12-03T13:38:52.2592802+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/wrong_log"}
+{"Time":"2026-12-03T13:38:52.2592802+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/wrong_log","Output":"=== RUN   TestIndependent/wrong_log\n"}
+{"Time":"2026-12-03T13:38:52.6188603+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/wrong_log","Output":"--- PASS: TestIndependent/wrong_log (0.36s)\n"}
+{"Time":"2026-12-03T13:38:52.6188603+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/wrong_log","Elapsed":0.36}
+{"Time":"2026-12-03T13:38:52.6188603+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/second_bad_signature"}
+{"Time":"2026-12-03T13:38:52.6188603+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/second_bad_signature","Output":"=== RUN   TestIndependent/second_bad_signature\n"}
+{"Time":"2026-12-03T13:38:52.8597835+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/second_bad_signature","Output":"--- PASS: TestIndependent/second_bad_signature (0.24s)\n"}
+{"Time":"2026-12-03T13:38:52.8597835+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/second_bad_signature","Elapsed":0.24}
+{"Time":"2026-12-03T13:38:52.8597835+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/stale_missing_quote"}
+{"Time":"2026-12-03T13:38:52.8597835+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/stale_missing_quote","Output":"=== RUN   TestIndependent/stale_missing_quote\n"}
+{"Time":"2026-12-03T13:38:52.9367006+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/stale_missing_quote","Output":"--- PASS: TestIndependent/stale_missing_quote (0.08s)\n"}
+{"Time":"2026-12-03T13:38:52.9373221+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/stale_missing_quote","Elapsed":0.08}
+{"Time":"2026-12-03T13:38:52.9373221+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/complementary_quotes"}
+{"Time":"2026-12-03T13:38:52.9373221+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/complementary_quotes","Output":"=== RUN   TestIndependent/complementary_quotes\n"}
+{"Time":"2026-12-03T13:38:53.1336417+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/complementary_quotes","Output":"--- PASS: TestIndependent/complementary_quotes (0.20s)\n"}
+{"Time":"2026-12-03T13:38:53.1345911+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/complementary_quotes","Elapsed":0.2}
+{"Time":"2026-12-03T13:38:53.1345911+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/metadata_copies"}
+{"Time":"2026-12-03T13:38:53.1345911+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/metadata_copies","Output":"=== RUN   TestIndependent/metadata_copies\n"}
+{"Time":"2026-12-03T13:38:53.165765+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/metadata_copies","Output":"--- PASS: TestIndependent/metadata_copies (0.03s)\n"}
+{"Time":"2026-12-03T13:38:53.1664262+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/metadata_copies","Elapsed":0.03}
+{"Time":"2026-12-03T13:38:53.1664262+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/initial_zero"}
+{"Time":"2026-12-03T13:38:53.1664262+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/initial_zero","Output":"=== RUN   TestIndependent/initial_zero\n"}
+{"Time":"2026-12-03T13:38:53.3389017+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/initial_zero","Output":"--- PASS: TestIndependent/initial_zero (0.17s)\n"}
+{"Time":"2026-12-03T13:38:53.3389017+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/initial_zero","Elapsed":0.17}
+{"Time":"2026-12-03T13:38:53.3389017+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/initial_ff"}
+{"Time":"2026-12-03T13:38:53.3389017+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/initial_ff","Output":"=== RUN   TestIndependent/initial_ff\n"}
+{"Time":"2026-12-03T13:38:53.7573816+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/initial_ff","Output":"--- PASS: TestIndependent/initial_ff (0.42s)\n"}
+{"Time":"2026-12-03T13:38:53.7581363+08:00","Action":"pass","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/initial_ff","Elapsed":0.42}
+{"Time":"2026-12-03T13:38:53.7581363+08:00","Action":"run","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/same_index_two_banks_valid"}
+{"Time":"2026-12-03T13:38:53.7581363+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/same_index_two_banks_valid","Output":"=== RUN   TestIndependent/same_index_two_banks_valid\n"}
+{"Time":"2026-12-03T13:38:53.8424241+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/same_index_two_banks_valid","Output":"    contract_test.go:95: valid independently signed evidence rejected: quote 0: quote PCR digest is 32 bytes, want 20\n"}
+{"Time":"2026-12-03T13:38:53.8430365+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/same_index_two_banks_valid","Output":"--- FAIL: TestIndependent/same_index_two_banks_valid (0.08s)\n"}
+{"Time":"2026-12-03T13:38:53.8430365+08:00","Action":"fail","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent/same_index_two_banks_valid","Elapsed":0.08}
+{"Time":"2026-12-03T13:38:53.8430365+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent","Output":"--- FAIL: TestIndependent (3.31s)\n"}
+{"Time":"2026-12-03T13:38:53.8430365+08:00","Action":"fail","Package":"github.com/google/go-attestation/independent","Test":"TestIndependent","Elapsed":3.31}
+{"Time":"2026-12-03T13:38:53.8430365+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Output":"FAIL\n"}
+{"Time":"2026-12-03T13:38:53.8535686+08:00","Action":"output","Package":"github.com/google/go-attestation/independent","Output":"FAIL\tgithub.com/google/go-attestation/independent\t3.349s\n"}
+{"Time":"2026-12-03T13:38:53.8535686+08:00","Action":"fail","Package":"github.com/google/go-attestation/independent","Elapsed":3.35}
